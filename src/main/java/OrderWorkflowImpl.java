@@ -13,7 +13,7 @@ public class OrderWorkflowImpl implements OrderWorkflow {
     private boolean inStock = false;
 
     static boolean needsReview(int amount) {
-        return amount > 500; // STEP 2: change 1000 to 500
+        return amount > 1000; // STEP 2: change 1000 to 500
     }
 
     @Override
